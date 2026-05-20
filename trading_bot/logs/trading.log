@@ -1,0 +1,20 @@
+2026-05-20 23:54:07,852 - INFO - Placing MARKET order
+2026-05-20 23:54:10,163 - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-05-21 00:25:08,046 - INFO - Placing LIMIT order
+2026-05-21 00:25:10,685 - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-05-21 00:27:01,797 - INFO - Placing LIMIT order
+2026-05-21 00:27:04,710 - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-05-21 00:35:00,005 - INFO - Placing LIMIT order
+2026-05-21 00:35:02,508 - ERROR - Binance API Error: APIError(code=-4016): Limit price can't be higher than 81205.49.
+2026-05-21 00:37:21,795 - INFO - Placing LIMIT order
+2026-05-21 00:37:24,814 - ERROR - Binance API Error: APIError(code=-4024): Limit price can't be lower than 73463.42.
+2026-05-21 00:40:36,286 - INFO - Placing LIMIT order
+2026-05-21 00:40:38,731 - ERROR - Binance API Error: APIError(code=-4024): Limit price can't be lower than 73510.76.
+2026-05-21 00:43:25,216 - INFO - Placing LIMIT order
+2026-05-21 00:43:28,905 - ERROR - Binance API Error: APIError(code=-4024): Limit price can't be lower than 73504.92.
+2026-05-21 00:44:01,759 - INFO - Placing LIMIT order
+2026-05-21 00:44:04,369 - INFO - Order Success: {'orderId': 13169279419, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJc094cd8f66c19da476a017', 'price': '30000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779304443768}
+2026-05-21 00:45:44,448 - INFO - Placing LIMIT order
+2026-05-21 00:45:47,021 - INFO - Order Success: {'orderId': 13169285069, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ67851ea67ad644c9bbfc45', 'price': '30000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779304546405}
+2026-05-21 00:56:17,043 - INFO - Placing MARKET order
+2026-05-21 00:56:19,993 - INFO - Order Success: {'orderId': 13169325127, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ5b53cb18e11a287768f3e6', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779305179390}
